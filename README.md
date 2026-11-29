@@ -67,19 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · The Integer cache**
+**🐍 Python · Sorting by key**
 
-Integer objects from -128 to 127 come from a cache, so == sometimes "works". Compare objects with equals.
+sorted takes a key, and Python's sort is stable: equal elements keep their original order.
 
-```java
-Integer a = 127, b = 127;
-Integer c = 128, d = 128;
-System.out.println(a == b);      // true
-System.out.println(c == d);      // false
-System.out.println(c.equals(d)); // true
+```python
+ores = [("iron", 3), ("gold", 1), ("coal", 3)]
+print(sorted(ores, key=lambda o: o[1]))
+# [('gold', 1), ('iron', 3), ('coal', 3)]
 ```
 
-<sub>Nov 28, 2026 · 46 of 60 shown · tomorrow: Python</sub>
+<sub>Nov 29, 2026 · 47 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
