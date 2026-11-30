@@ -67,17 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Sorting by key**
+**☕ Java · Silent overflow**
 
-sorted takes a key, and Python's sort is stable: equal elements keep their original order.
+int overflows without any error and wraps to negative. The Math.*Exact methods throw instead.
 
-```python
-ores = [("iron", 3), ("gold", 1), ("coal", 3)]
-print(sorted(ores, key=lambda o: o[1]))
-# [('gold', 1), ('iron', 3), ('coal', 3)]
+```java
+System.out.println(Integer.MAX_VALUE + 1); // -2147483648
+Math.addExact(Integer.MAX_VALUE, 1);       // ArithmeticException
 ```
 
-<sub>Nov 29, 2026 · 47 of 60 shown · tomorrow: Java</sub>
+<sub>Nov 30, 2026 · 48 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
