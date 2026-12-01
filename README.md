@@ -67,16 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · Silent overflow**
+**🐍 Python · Counter**
 
-int overflows without any error and wraps to negative. The Math.*Exact methods throw instead.
+collections.Counter counts elements in a single line.
 
-```java
-System.out.println(Integer.MAX_VALUE + 1); // -2147483648
-Math.addExact(Integer.MAX_VALUE, 1);       // ArithmeticException
+```python
+from collections import Counter
+c = Counter("abracadabra")
+print(c.most_common(2))  # [('a', 5), ('b', 2)]
 ```
 
-<sub>Nov 30, 2026 · 48 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 01, 2026 · 49 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
