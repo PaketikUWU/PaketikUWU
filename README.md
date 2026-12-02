@@ -67,17 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Counter**
+**☕ Java · try-with-resources**
 
-collections.Counter counts elements in a single line.
+Resources declared in try(...) close automatically — even if an error happens.
 
-```python
-from collections import Counter
-c = Counter("abracadabra")
-print(c.most_common(2))  # [('a', 5), ('b', 2)]
+```java
+try (var reader = Files.newBufferedReader(Path.of("config.txt"))) {
+    System.out.println(reader.readLine());
+}
 ```
 
-<sub>Dec 01, 2026 · 49 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 02, 2026 · 50 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
