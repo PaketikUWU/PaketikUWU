@@ -1,5 +1,5 @@
 {
-  "trips": 49,
+  "trips": 50,
   "accidents": 10,
   "inventory": {
     "Gold": 33,
@@ -10,8 +10,8 @@
     "Ancient Debris": 3,
     "Diamond": 5,
     "Coal": 140,
-    "Quartz": 112,
-    "Nether Gold": 41
+    "Quartz": 118,
+    "Nether Gold": 49
   },
   "record": {
     "date": "2026-10-27",
@@ -25,6 +25,18 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-03",
+      "trip": {
+        "dim": "nether",
+        "y": 44,
+        "ores": {
+          "Quartz": 6,
+          "Nether Gold": 8
+        },
+        "value": 22
+      }
+    },
     {
       "date": "2026-12-02",
       "trip": {
@@ -87,18 +99,6 @@
           "Iron": 10
         },
         "value": 20
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "trip": {
-        "dim": "nether",
-        "y": 115,
-        "ores": {
-          "Nether Gold": 14,
-          "Quartz": 8
-        },
-        "value": 36
       }
     }
   ]
