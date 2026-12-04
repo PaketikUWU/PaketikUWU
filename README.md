@@ -67,17 +67,19 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · try-with-resources**
+**🐍 Python · else on loops**
 
-Resources declared in try(...) close automatically — even if an error happens.
+for and while loops can have an else block — it runs only if the loop finished without a break.
 
-```java
-try (var reader = Files.newBufferedReader(Path.of("config.txt"))) {
-    System.out.println(reader.readLine());
-}
+```python
+for n in [3, 5, 7]:
+    if n % 2 == 0:
+        break
+else:
+    print("no even numbers")
 ```
 
-<sub>Dec 02, 2026 · 50 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 04, 2026 · 51 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
