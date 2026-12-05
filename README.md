@@ -67,19 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · else on loops**
+**☕ Java · instanceof and null**
 
-for and while loops can have an else block — it runs only if the loop finished without a break.
+null instanceof anything is always false, so you don't need a separate null check before instanceof.
 
-```python
-for n in [3, 5, 7]:
-    if n % 2 == 0:
-        break
-else:
-    print("no even numbers")
+```java
+Object o = null;
+System.out.println(o instanceof String); // false
 ```
 
-<sub>Dec 04, 2026 · 51 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 05, 2026 · 52 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
