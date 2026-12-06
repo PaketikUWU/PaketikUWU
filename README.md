@@ -67,16 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · instanceof and null**
+**🐍 Python · Star unpacking**
 
-null instanceof anything is always false, so you don't need a separate null check before instanceof.
+A star collects "everything else" into a list.
 
-```java
-Object o = null;
-System.out.println(o instanceof String); // false
+```python
+first, *middle, last = [1, 2, 3, 4, 5]
+print(middle)  # [2, 3, 4]
 ```
 
-<sub>Dec 05, 2026 · 52 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 06, 2026 · 53 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
