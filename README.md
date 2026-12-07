@@ -67,16 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Star unpacking**
+**☕ Java · List.of**
 
-A star collects "everything else" into a list.
+List.of, Set.of and Map.of (Java 9+) create immutable collections. Calling add throws an exception.
 
-```python
-first, *middle, last = [1, 2, 3, 4, 5]
-print(middle)  # [2, 3, 4]
+```java
+var ores = List.of("coal", "iron", "gold");
+ores.add("diamond"); // UnsupportedOperationException
 ```
 
-<sub>Dec 06, 2026 · 53 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 07, 2026 · 54 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
