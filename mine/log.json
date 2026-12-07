@@ -1,15 +1,15 @@
 {
-  "trips": 53,
+  "trips": 54,
   "accidents": 10,
   "inventory": {
     "Gold": 33,
     "Redstone": 85,
-    "Iron": 142,
-    "Copper": 197,
+    "Iron": 146,
+    "Copper": 210,
     "Lapis": 39,
     "Ancient Debris": 3,
     "Diamond": 6,
-    "Coal": 140,
+    "Coal": 147,
     "Quartz": 136,
     "Nether Gold": 54
   },
@@ -25,6 +25,19 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-07",
+      "trip": {
+        "dim": "overworld",
+        "y": 21,
+        "ores": {
+          "Coal": 7,
+          "Copper": 13,
+          "Iron": 4
+        },
+        "value": 28
+      }
+    },
     {
       "date": "2026-12-06",
       "trip": {
@@ -91,17 +104,6 @@
       "date": "2026-11-30",
       "trip": {
         "accident": "🔥 Fell into lava, all the loot burned!"
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "trip": {
-        "dim": "overworld",
-        "y": 78,
-        "ores": {
-          "Coal": 31
-        },
-        "value": 31
       }
     }
   ]
