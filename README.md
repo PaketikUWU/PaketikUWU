@@ -67,16 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · List.of**
+**🐍 Python · f-strings with =**
 
-List.of, Set.of and Map.of (Java 9+) create immutable collections. Calling add throws an exception.
+An = inside an f-string prints both the expression and its value. Perfect for debugging (Python 3.8+).
 
-```java
-var ores = List.of("coal", "iron", "gold");
-ores.add("diamond"); // UnsupportedOperationException
+```python
+x = 42
+print(f"{x=}")        # x=42
+print(f"{x * 2 = }")    # x * 2 = 84
 ```
 
-<sub>Dec 07, 2026 · 54 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 08, 2026 · 55 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
