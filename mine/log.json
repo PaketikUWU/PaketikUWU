@@ -1,6 +1,6 @@
 {
-  "trips": 55,
-  "accidents": 11,
+  "trips": 56,
+  "accidents": 12,
   "inventory": {
     "Gold": 33,
     "Redstone": 85,
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-09",
+      "trip": {
+        "accident": "🔥 Fell into lava, all the loot burned!"
+      }
+    },
     {
       "date": "2026-12-08",
       "trip": {
@@ -92,18 +98,6 @@
           "Nether Gold": 8
         },
         "value": 22
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "trip": {
-        "dim": "overworld",
-        "y": -24,
-        "ores": {
-          "Iron": 8,
-          "Lapis": 7
-        },
-        "value": 30
       }
     }
   ]
