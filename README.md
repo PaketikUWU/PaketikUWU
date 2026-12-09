@@ -67,17 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · f-strings with =**
+**☕ Java · New String methods**
 
-An = inside an f-string prints both the expression and its value. Perfect for debugging (Python 3.8+).
+Since Java 11 strings have repeat, isBlank, strip and lines.
 
-```python
-x = 42
-print(f"{x=}")        # x=42
-print(f"{x * 2 = }")    # x * 2 = 84
+```java
+System.out.println("=".repeat(10));
+System.out.println("   ".isBlank()); // true
+System.out.println("  hi ".strip()); // "hi"
 ```
 
-<sub>Dec 08, 2026 · 55 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 09, 2026 · 56 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
