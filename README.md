@@ -67,17 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · New String methods**
+**🐍 Python · Chained comparisons**
 
-Since Java 11 strings have repeat, isBlank, strip and lines.
+Comparisons can be chained, just like in math.
 
-```java
-System.out.println("=".repeat(10));
-System.out.println("   ".isBlank()); // true
-System.out.println("  hi ".strip()); // "hi"
+```python
+x = 5
+print(1 < x < 10)       # True
+print(1 < x > 3)        # True
 ```
 
-<sub>Dec 09, 2026 · 56 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 10, 2026 · 57 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
