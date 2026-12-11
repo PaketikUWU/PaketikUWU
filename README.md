@@ -67,17 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Chained comparisons**
+**☕ Java · Underscores in numbers**
 
-Comparisons can be chained, just like in math.
+Just like in Python, long numbers can be split with underscores (Java 7+).
 
-```python
-x = 5
-print(1 < x < 10)       # True
-print(1 < x > 3)        # True
+```java
+long ticks = 24_000L;
+int color = 0xFF_7A_1A;
 ```
 
-<sub>Dec 10, 2026 · 57 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 11, 2026 · 58 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
