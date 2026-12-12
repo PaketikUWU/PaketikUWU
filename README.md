@@ -67,16 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · Underscores in numbers**
+**🐍 Python · itertools.pairwise**
 
-Just like in Python, long numbers can be split with underscores (Java 7+).
+pairwise (3.10+) yields neighbouring pairs — handy for differences between elements.
 
-```java
-long ticks = 24_000L;
-int color = 0xFF_7A_1A;
+```python
+from itertools import pairwise
+print(list(pairwise([1, 4, 9, 16])))
+# [(1, 4), (4, 9), (9, 16)]
 ```
 
-<sub>Dec 11, 2026 · 58 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 12, 2026 · 59 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
