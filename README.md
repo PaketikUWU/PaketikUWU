@@ -67,17 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · itertools.pairwise**
+**☕ Java · instanceof with a variable**
 
-pairwise (3.10+) yields neighbouring pairs — handy for differences between elements.
+Since Java 16 instanceof declares a variable of the right type — no manual cast.
 
-```python
-from itertools import pairwise
-print(list(pairwise([1, 4, 9, 16])))
-# [(1, 4), (4, 9), (9, 16)]
+```java
+if (obj instanceof String s && !s.isEmpty()) {
+    System.out.println(s.length());
+}
 ```
 
-<sub>Dec 12, 2026 · 59 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 13, 2026 · 60 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
