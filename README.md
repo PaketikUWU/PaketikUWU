@@ -67,17 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · instanceof with a variable**
+**🐍 Python · enumerate with start**
 
-Since Java 16 instanceof declares a variable of the right type — no manual cast.
+enumerate can start counting from any number, not just zero.
 
-```java
-if (obj instanceof String s && !s.isEmpty()) {
-    System.out.println(s.length());
-}
+```python
+for i, name in enumerate(["Python", "Java"], start=1):
+    print(i, name)
 ```
 
-<sub>Dec 13, 2026 · 60 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 14, 2026 · 31 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
