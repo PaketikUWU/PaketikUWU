@@ -67,16 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · enumerate with start**
+**☕ Java · jshell**
 
-enumerate can start counting from any number, not just zero.
+Since Java 9 there's jshell — a console to try code without a class or main.
 
-```python
-for i, name in enumerate(["Python", "Java"], start=1):
-    print(i, name)
+```java
+$ jshell
+jshell> 2 + 2
+$1 ==> 4
 ```
 
-<sub>Dec 14, 2026 · 31 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 15, 2026 · 2 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
