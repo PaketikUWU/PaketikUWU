@@ -87,25 +87,25 @@ Every day a bot goes mining at a random depth. Deeper means diamonds, higher mea
 and every now and then a creeper ruins the trip.
 
 <!--MINE:START-->
-> ⛏️ **Trip of Dec 13, 2026:** ⛰️ Overworld, Y=-29: 🔴 Redstone ×6, ⚪ Iron ×6 · value **24**
+> ⛏️ **Trip of Dec 15, 2026:** ⛰️ Overworld, Y=6: 🔵 Lapis ×8, ⚪ Iron ×8, 🟡 Gold ×2 · value **40**
 >
 > 🏆 **Record:** 🔥 Nether, Y=10: 🟤 Ancient Debris ×3 · value **75** (Oct 27, 2026)
 >
-> 🎒 **Inventory:** 🟠 210 · ⚪ 162 · ⚫ 153 · 🤍 136 · 🔴 99 · 🟡 54 · 🔵 52 · 🟡 34 · 💎 6 · 🟤 3
+> 🎒 **Inventory:** 🟠 210 · ⚪ 170 · ⚫ 153 · 🤍 136 · 🔴 99 · 🔵 60 · 🟡 54 · 🟡 36 · 💎 6 · 🟤 3
 >
-> 🗺️ Trips: **59** · ☠️ Failures: **12**
+> 🗺️ Trips: **60** · ☠️ Failures: **12**
 
 <details><summary>Miner's log</summary>
 
 | Date | Trip |
 |---|---|
+| Dec 15, 2026 | ⛰️ Overworld, Y=6: 🔵 Lapis ×8, ⚪ Iron ×8, 🟡 Gold ×2 · value **40** |
 | Dec 13, 2026 | ⛰️ Overworld, Y=-29: 🔴 Redstone ×6, ⚪ Iron ×6 · value **24** |
 | Dec 12, 2026 | ⛰️ Overworld, Y=5: 🔵 Lapis ×13, ⚫ Coal ×6, ⚪ Iron ×3 · value **38** |
 | Dec 11, 2026 | ⛰️ Overworld, Y=-44: 🔴 Redstone ×8, ⚪ Iron ×7, 🟡 Gold ×1 · value **34** |
 | Dec 09, 2026 | 🔥 Fell into lava, all the loot burned! |
 | Dec 08, 2026 | 🔥 Fell into lava, all the loot burned! |
 | Dec 07, 2026 | ⛰️ Overworld, Y=21: 🟠 Copper ×13, ⚫ Coal ×7, ⚪ Iron ×4 · value **28** |
-| Dec 06, 2026 | ⛰️ Overworld, Y=-51: 🔴 Redstone ×8, 🔵 Lapis ×6, 💎 Diamond ×1 · value **38** |
 
 </details>
 <!--MINE:END-->
