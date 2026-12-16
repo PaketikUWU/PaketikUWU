@@ -67,17 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · jshell**
+**🐍 Python · Dicts keep order**
 
-Since Java 9 there's jshell — a console to try code without a class or main.
+Since Python 3.7 the insertion order of dict keys is guaranteed by the language.
 
-```java
-$ jshell
-jshell> 2 + 2
-$1 ==> 4
+```python
+d = {"b": 1, "a": 2}
+d["c"] = 3
+print(list(d))  # ['b', 'a', 'c']
 ```
 
-<sub>Dec 15, 2026 · 2 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 16, 2026 · 3 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
