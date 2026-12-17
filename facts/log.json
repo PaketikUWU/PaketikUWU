@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-16",
-  "lang": "python",
-  "index": 11,
+  "date": "2026-12-17",
+  "lang": "java",
+  "index": 29,
   "shown": {
     "python": [
       9,
       11
     ],
     "java": [
-      24
+      24,
+      29
     ]
   }
 }
