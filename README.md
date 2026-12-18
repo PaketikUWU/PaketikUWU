@@ -67,15 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · The diamond operator**
+**🐍 Python · breakpoint()**
 
-Since Java 7 you don't have to repeat the generic type on the right — the compiler infers it.
+The built-in breakpoint() (3.7+) pauses the program and opens the pdb debugger.
 
-```java
-Map<String, List<Integer>> scores = new HashMap<>();
+```python
+def damage(hp, hit):
+    breakpoint()  # inspect variables here
+    return hp - hit
 ```
 
-<sub>Dec 17, 2026 · 4 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 18, 2026 · 5 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
