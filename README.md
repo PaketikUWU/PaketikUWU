@@ -67,17 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · breakpoint()**
+**☕ Java · instanceof with a variable**
 
-The built-in breakpoint() (3.7+) pauses the program and opens the pdb debugger.
+Since Java 16 instanceof declares a variable of the right type — no manual cast.
 
-```python
-def damage(hp, hit):
-    breakpoint()  # inspect variables here
-    return hp - hit
+```java
+if (obj instanceof String s && !s.isEmpty()) {
+    System.out.println(s.length());
+}
 ```
 
-<sub>Dec 18, 2026 · 5 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 19, 2026 · 6 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
