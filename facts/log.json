@@ -1,12 +1,13 @@
 {
-  "date": "2026-12-19",
-  "lang": "java",
-  "index": 4,
+  "date": "2026-12-20",
+  "lang": "python",
+  "index": 0,
   "shown": {
     "python": [
       9,
       11,
-      22
+      22,
+      0
     ],
     "java": [
       24,
