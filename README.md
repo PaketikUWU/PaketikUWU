@@ -67,16 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · The walrus operator :=**
+**☕ Java · Method references**
 
-Since Python 3.8 you can assign a value right inside an expression — handy in while and if.
+Instead of a lambda you can pass a method reference with ::.
 
-```python
-while (line := input()) != "exit":
-    print(line)
+```java
+names.forEach(System.out::println);
+names.sort(String::compareToIgnoreCase);
 ```
 
-<sub>Dec 20, 2026 · 7 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 21, 2026 · 8 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
