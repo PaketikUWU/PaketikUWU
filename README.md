@@ -87,25 +87,25 @@ Every day a bot goes mining at a random depth. Deeper means diamonds, higher mea
 and every now and then a creeper ruins the trip.
 
 <!--MINE:START-->
-> ⛏️ **Trip of Dec 22, 2026:** 💥 A creeper sneaked up from behind, trip ruined!
+> ⛏️ **Trip of Dec 23, 2026:** 🔥 Nether, Y=74: 🟡 Nether Gold ×8, 🤍 Quartz ×7 · value **23**
 >
 > 🏆 **Record:** 🔥 Nether, Y=10: 🟤 Ancient Debris ×3 · value **75** (Oct 27, 2026)
 >
-> 🎒 **Inventory:** 🟠 242 · ⚪ 201 · ⚫ 171 · 🤍 147 · 🔴 103 · 🔵 73 · 🟡 56 · 🟡 37 · 💎 6 · 🟤 3
+> 🎒 **Inventory:** 🟠 242 · ⚪ 201 · ⚫ 171 · 🤍 154 · 🔴 103 · 🔵 73 · 🟡 64 · 🟡 37 · 💎 6 · 🟤 3
 >
-> 🗺️ Trips: **67** · ☠️ Failures: **13**
+> 🗺️ Trips: **68** · ☠️ Failures: **13**
 
 <details><summary>Miner's log</summary>
 
 | Date | Trip |
 |---|---|
+| Dec 23, 2026 | 🔥 Nether, Y=74: 🟡 Nether Gold ×8, 🤍 Quartz ×7 · value **23** |
 | Dec 22, 2026 | 💥 A creeper sneaked up from behind, trip ruined! |
 | Dec 21, 2026 | ⛰️ Overworld, Y=19: ⚪ Iron ×14 · value **28** |
 | Dec 20, 2026 | ⛰️ Overworld, Y=72: ⚫ Coal ×18 · value **18** |
 | Dec 19, 2026 | 🔥 Nether, Y=62: 🤍 Quartz ×11, 🟡 Nether Gold ×2 · value **15** |
 | Dec 18, 2026 | ⛰️ Overworld, Y=-23: 🔵 Lapis ×13, 🔴 Redstone ×4, 🟡 Gold ×1 · value **38** |
 | Dec 17, 2026 | ⛰️ Overworld, Y=-30: ⚪ Iron ×17 · value **34** |
-| Dec 16, 2026 | ⛰️ Overworld, Y=56: 🟠 Copper ×32 · value **32** |
 
 </details>
 <!--MINE:END-->
