@@ -67,17 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · 0.1 + 0.2**
+**☕ Java · char is a number**
 
-Floats are stored in binary and aren't exact. Use math.isclose to compare them and decimal for money.
+In arithmetic a char turns into an int.
 
-```python
-import math
-print(0.1 + 0.2 == 0.3)              # False
-print(math.isclose(0.1 + 0.2, 0.3))  # True
+```java
+System.out.println('a' + 1);        // 98
+System.out.println((char) ('a' + 1)); // b
 ```
 
-<sub>Dec 22, 2026 · 9 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 23, 2026 · 10 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
