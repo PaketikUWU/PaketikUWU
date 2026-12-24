@@ -67,16 +67,20 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · char is a number**
+**🐍 Python · Trap: mutable default argument**
 
-In arithmetic a char turns into an int.
+A default value is created once, when the function is defined, not on every call.
 
-```java
-System.out.println('a' + 1);        // 98
-System.out.println((char) ('a' + 1)); // b
+```python
+def add(item, bag=[]):
+    bag.append(item)
+    return bag
+
+add(1); print(add(2))  # [1, 2] — surprise!
+# fix: bag=None, then bag = bag or []
 ```
 
-<sub>Dec 23, 2026 · 10 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 24, 2026 · 11 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
