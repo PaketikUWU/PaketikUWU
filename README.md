@@ -67,20 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Trap: mutable default argument**
+**☕ Java · New String methods**
 
-A default value is created once, when the function is defined, not on every call.
+Since Java 11 strings have repeat, isBlank, strip and lines.
 
-```python
-def add(item, bag=[]):
-    bag.append(item)
-    return bag
-
-add(1); print(add(2))  # [1, 2] — surprise!
-# fix: bag=None, then bag = bag or []
+```java
+System.out.println("=".repeat(10));
+System.out.println("   ".isBlank()); // true
+System.out.println("  hi ".strip()); // "hi"
 ```
 
-<sub>Dec 24, 2026 · 11 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 25, 2026 · 12 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
