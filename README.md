@@ -67,17 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · New String methods**
+**🐍 Python · Generators save memory**
 
-Since Java 11 strings have repeat, isBlank, strip and lines.
+A generator expression doesn't build the whole list — it yields items one by one.
 
-```java
-System.out.println("=".repeat(10));
-System.out.println("   ".isBlank()); // true
-System.out.println("  hi ".strip()); // "hi"
+```python
+total = sum(x * x for x in range(10_000_000))
+print(total)  # no 10-million-element list
 ```
 
-<sub>Dec 25, 2026 · 12 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 26, 2026 · 13 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
