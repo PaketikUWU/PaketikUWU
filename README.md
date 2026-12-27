@@ -67,16 +67,18 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Generators save memory**
+**☕ Java · Stream API**
 
-A generator expression doesn't build the whole list — it yields items one by one.
+Streams let you filter and transform collections with a chain of calls. toList() exists since Java 16.
 
-```python
-total = sum(x * x for x in range(10_000_000))
-print(total)  # no 10-million-element list
+```java
+List<String> loud = names.stream()
+    .filter(n -> n.length() > 3)
+    .map(String::toUpperCase)
+    .toList();
 ```
 
-<sub>Dec 26, 2026 · 13 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 27, 2026 · 14 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
