@@ -67,18 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · Stream API**
+**🐍 Python · Underscores in numbers**
 
-Streams let you filter and transform collections with a chain of calls. toList() exists since Java 16.
+Long numbers can be split with underscores — the value doesn't change.
 
-```java
-List<String> loud = names.stream()
-    .filter(n -> n.length() > 3)
-    .map(String::toUpperCase)
-    .toList();
+```python
+price = 1_000_000
+mask = 0b1111_0000
+print(price + 1)  # 1000001
 ```
 
-<sub>Dec 27, 2026 · 14 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 28, 2026 · 15 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
