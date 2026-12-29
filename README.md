@@ -67,17 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Underscores in numbers**
+**☕ Java · instanceof and null**
 
-Long numbers can be split with underscores — the value doesn't change.
+null instanceof anything is always false, so you don't need a separate null check before instanceof.
 
-```python
-price = 1_000_000
-mask = 0b1111_0000
-print(price + 1)  # 1000001
+```java
+Object o = null;
+System.out.println(o instanceof String); // false
 ```
 
-<sub>Dec 28, 2026 · 15 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 29, 2026 · 16 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
