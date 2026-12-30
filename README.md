@@ -67,16 +67,17 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · instanceof and null**
+**🐍 Python · any and all**
 
-null instanceof anything is always false, so you don't need a separate null check before instanceof.
+any() and all() work with generators and stop as soon as the answer is known.
 
-```java
-Object o = null;
-System.out.println(o instanceof String); // false
+```python
+nums = [2, 4, 7, 8]
+print(any(n % 2 for n in nums))  # True
+print(all(n > 0 for n in nums))  # True
 ```
 
-<sub>Dec 29, 2026 · 16 of 60 shown · tomorrow: Python</sub>
+<sub>Dec 30, 2026 · 17 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
