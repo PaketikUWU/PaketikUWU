@@ -67,17 +67,16 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · any and all**
+**☕ Java · Underscores in numbers**
 
-any() and all() work with generators and stop as soon as the answer is known.
+Just like in Python, long numbers can be split with underscores (Java 7+).
 
-```python
-nums = [2, 4, 7, 8]
-print(any(n % 2 for n in nums))  # True
-print(all(n > 0 for n in nums))  # True
+```java
+long ticks = 24_000L;
+int color = 0xFF_7A_1A;
 ```
 
-<sub>Dec 30, 2026 · 17 of 60 shown · tomorrow: Java</sub>
+<sub>Dec 31, 2026 · 18 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
