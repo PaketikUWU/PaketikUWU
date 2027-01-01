@@ -1,10 +1,10 @@
 {
-  "trips": 76,
+  "trips": 77,
   "accidents": 13,
   "inventory": {
     "Gold": 41,
-    "Redstone": 109,
-    "Iron": 250,
+    "Redstone": 125,
+    "Iron": 252,
     "Copper": 255,
     "Lapis": 86,
     "Ancient Debris": 3,
@@ -25,6 +25,18 @@
     }
   },
   "history": [
+    {
+      "date": "2027-01-01",
+      "trip": {
+        "dim": "overworld",
+        "y": -20,
+        "ores": {
+          "Iron": 2,
+          "Redstone": 16
+        },
+        "value": 36
+      }
+    },
     {
       "date": "2026-12-31",
       "trip": {
@@ -95,18 +107,6 @@
           "Redstone": 6
         },
         "value": 32
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "trip": {
-        "dim": "overworld",
-        "y": -41,
-        "ores": {
-          "Diamond": 3,
-          "Lapis": 7
-        },
-        "value": 44
       }
     }
   ]
