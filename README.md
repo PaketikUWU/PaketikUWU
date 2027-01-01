@@ -67,16 +67,21 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**☕ Java · Underscores in numbers**
+**🐍 Python · Caching in one line**
 
-Just like in Python, long numbers can be split with underscores (Java 7+).
+The @cache decorator (Python 3.9+) remembers function results — recursion becomes instant.
 
-```java
-long ticks = 24_000L;
-int color = 0xFF_7A_1A;
+```python
+from functools import cache
+
+@cache
+def fib(n):
+    return n if n < 2 else fib(n - 1) + fib(n - 2)
+
+print(fib(200))
 ```
 
-<sub>Dec 31, 2026 · 18 of 60 shown · tomorrow: Python</sub>
+<sub>Jan 01, 2027 · 19 of 60 shown · tomorrow: Java</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
