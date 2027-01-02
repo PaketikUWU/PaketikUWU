@@ -89,25 +89,25 @@ Every day a bot goes mining at a random depth. Deeper means diamonds, higher mea
 and every now and then a creeper ruins the trip.
 
 <!--MINE:START-->
-> ⛏️ **Trip of Jan 01, 2027:** ⛰️ Overworld, Y=-20: 🔴 Redstone ×16, ⚪ Iron ×2 · value **36**
+> ⛏️ **Trip of Jan 02, 2027:** ⛰️ Overworld, Y=85: ⚫ Coal ×15 · value **15**
 >
 > 🏆 **Record:** 🔥 Nether, Y=10: 🟤 Ancient Debris ×3 · value **75** (Oct 27, 2026)
 >
-> 🎒 **Inventory:** 🟠 255 · ⚪ 252 · ⚫ 201 · 🤍 162 · 🔴 125 · 🔵 86 · 🟡 80 · 🟡 41 · 💎 9 · 🟤 3
+> 🎒 **Inventory:** 🟠 255 · ⚪ 252 · ⚫ 216 · 🤍 162 · 🔴 125 · 🔵 86 · 🟡 80 · 🟡 41 · 💎 9 · 🟤 3
 >
-> 🗺️ Trips: **77** · ☠️ Failures: **13**
+> 🗺️ Trips: **78** · ☠️ Failures: **13**
 
 <details><summary>Miner's log</summary>
 
 | Date | Trip |
 |---|---|
+| Jan 02, 2027 | ⛰️ Overworld, Y=85: ⚫ Coal ×15 · value **15** |
 | Jan 01, 2027 | ⛰️ Overworld, Y=-20: 🔴 Redstone ×16, ⚪ Iron ×2 · value **36** |
 | Dec 31, 2026 | 🔥 Nether, Y=76: 🟡 Nether Gold ×16, 🤍 Quartz ×8 · value **40** |
 | Dec 30, 2026 | ⛰️ Overworld, Y=76: ⚫ Coal ×10 · value **10** |
 | Dec 29, 2026 | ⛰️ Overworld, Y=-14: ⚪ Iron ×27 · value **54** |
 | Dec 28, 2026 | ⛰️ Overworld, Y=97: 🟠 Copper ×13, ⚫ Coal ×7 · value **20** |
 | Dec 27, 2026 | ⛰️ Overworld, Y=49: ⚫ Coal ×13, ⚪ Iron ×6, 🔵 Lapis ×6 · value **37** |
-| Dec 26, 2026 | ⛰️ Overworld, Y=-40: 🔴 Redstone ×6, 🟡 Gold ×4, ⚪ Iron ×2 · value **32** |
 
 </details>
 <!--MINE:END-->
