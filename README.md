@@ -67,21 +67,18 @@ with a little minigame, gear up with rods, hooks and bobbers, and sell your catc
 ### 📚 Fact of the day
 
 <!--FACT:START-->
-**🐍 Python · Caching in one line**
+**☕ Java · switch expressions**
 
-The @cache decorator (Python 3.9+) remembers function results — recursion becomes instant.
+Since Java 14 a switch can return a value, and the -> arrow never falls through to the next case.
 
-```python
-from functools import cache
-
-@cache
-def fib(n):
-    return n if n < 2 else fib(n - 1) + fib(n - 2)
-
-print(fib(200))
+```java
+String type = switch (day) {
+    case SATURDAY, SUNDAY -> "weekend";
+    default -> "workday";
+};
 ```
 
-<sub>Jan 01, 2027 · 19 of 60 shown · tomorrow: Java</sub>
+<sub>Jan 02, 2027 · 20 of 60 shown · tomorrow: Python</sub>
 <!--FACT:END-->
 
 <img src="./assets/divider.svg" alt="" width="100%">
